@@ -1,0 +1,25 @@
+{
+  "arxiv": {
+    "categories": ["astro-ph.EP", "astro-ph.SR"],
+    "rate_limit_seconds": 3
+  },
+  "claude": {
+    "model": "claude-opus-4-5-20251101",
+    "max_concurrent_sessions": 5,
+    "temperature": 0.3,
+    "stage1_threshold": 7.0
+  },
+  "output": {
+    "top_papers_count": 10,
+    "max_pdf_pages": 10,
+    "include_figures": true
+  },
+  "email": {
+    "to_address": "rkb9@uw.edu",
+    "mail_command": "mutt"
+  },
+  "cache": {
+    "enabled": true,
+    "expiry_days": 7
+  }
+}

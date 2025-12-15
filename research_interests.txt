@@ -1,0 +1,50 @@
+I am a researcher who investigates the evolution of planetary systems, focusing on planets that may be habitable. My research is mainly theoretical/computational and spans multiple disciplines:
+
+## Core Research Areas
+
+### Astrophysics
+- Stellar evolution and its effects on planetary systems
+- Galactic environmental effects on planetary habitability
+- Solar and stellar astrophysics
+- M-dwarf planetary systems
+
+### Planetary Science
+- Evolution of terrestrial planets (Earth, Venus, Mars)
+- Icy satellites of the Solar System's giant planets
+- Exoplanet characterization and formation
+- Rocky planet formation and evolution
+- Temperate planets in habitable zones
+
+### Atmospheric Science
+- Atmospheric escape mechanisms
+- Photochemistry
+- Climate modeling
+- Atmospheric characterization (including JWST observations)
+- Water retention on rocky planets
+
+### Geochemistry
+- Carbon cycle dynamics
+- Volcanism and outgassing
+- Plate tectonics vs stagnant lid regimes
+- Geochemical cycling
+
+### Geophysics
+- Mantle convection
+- Core geodynamo processes
+- Interior structure and evolution
+
+## Specific Topics of Interest
+- Planetary habitability and biosignatures
+- Tidal locking effects on habitability
+- Long-term climate stability
+- Water worlds and ocean planets
+- Comparative planetology (Earth-Venus-Mars)
+- Giant planet satellites (Europa, Enceladus, Titan)
+- Exoplanet atmospheres
+- Planet-star interactions
+
+## Keywords
+habitability, biosignatures, exoplanet atmospheres, terrestrial planets, atmospheric escape,
+M dwarfs, JWST, climate, mantle convection, plate tectonics, carbon cycle, volcanism,
+rocky planets, water retention, icy satellites, Europa, Enceladus, Titan, Venus, Mars,
+tidal locking, geodynamo, atmospheric characterization, planet formation

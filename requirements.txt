@@ -1,0 +1,17 @@
+# arXiv API
+arxiv>=2.1.0
+
+# Claude API
+anthropic>=0.18.0
+
+# PDF processing and figure extraction
+PyMuPDF>=1.23.0
+
+# Async HTTP
+aiohttp>=3.9.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Image processing
+Pillow>=10.0.0
